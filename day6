@@ -1,0 +1,99 @@
+const todos = [
+    {
+        id: 1,
+        text: 'Take out trash',
+        isCompleted: false,
+    },
+
+        {
+        id: 2,
+        text: 'Meet with boss',
+        isCompleted: true,
+    },
+
+        {
+        id: 3,
+        text: 'Dentist App',
+        isCompleted: false,
+    },
+]
+
+
+// const todosJSON = JSON.stringify(todos)
+// console.log(todosJSON)
+
+//FOR LOOPS
+// for (let i = 0; i < todos.length; i++){
+//     console.log(todos[1].id);
+// }
+
+//For loop new method
+
+// for(let todo of todos){
+//     console.log(todo.text)
+// }
+
+
+// High Order Array Method
+/*
+forEach
+map
+filter
+*/
+
+// todos.forEach(function(todo){
+//    console.log(todo.text)
+// })
+
+// const todoText = todos.map(function(todo) {
+//       return todo.text
+// })
+
+
+// const todoCompleted = todos.filter(function(todo) {
+//       return todo.isCompleted === false
+// }).map(function (todo) {
+//     return todo.text
+// })
+
+// console.log(todoCompleted)
+
+// let x = 11;
+
+// const color = x > 10 ? 'red' : 'blue'
+
+// console.log(color)
+
+//FUNCTIONS
+
+//OBJECT ORIENTED PROGRAMMING
+// constructor function
+// function Person(firstName, lastName, dOB){
+//     this.firstName = firstName
+//     this.lastName = lastName
+//     this.dOB = new Date(dOB)
+// }
+
+// const person1 = new Person('Enoch', 'Okey', '1992')
+// console.log(person1.dOB.getFullYear())
+
+// let student = new Object();
+// student.name = "Enoch"
+// student.age = 20
+// student.course = "Economics"
+
+// console.log(student)
+
+// function stud(name, age, studies){
+//     this.name = name
+//     this.age = age
+//     this.studies = studies
+// }
+
+// let study = stud("enoch", 20, "french")
+
+// console.log(study)
+
+
+
+

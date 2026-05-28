@@ -1,0 +1,60 @@
+// let subjectNames = ["English", "Mathematics", "Biology", "Physics", "Chemistry", "Agriculture"]
+// for (let i = 0; i <= 5; i++) {
+//     console.log(`${i + 1}. ${subjectNames[i]}`)
+// }
+
+// let temperature = [20, 18, 30, 28, 26]
+
+// let symbol = "°C"
+
+// for(let i = 0; i < temperature.length; i++){
+//     let weather = temperature[i]
+
+//     if(weather >= 30){
+//         console.log(`${weather}${symbol} Is Hot`)
+//     }else if(weather >= 20 && weather <= 30 ){
+//              console.log(`${weather}${symbol} Is Warm`)
+//     }else{
+//              console.log(`${weather}${symbol} Is Cold`)
+//     }
+// }
+
+const prompt = require("prompt-sync")()
+
+ let num = 0;
+ let numm = 0;
+ 
+
+//First step, declare an empty array for the cart
+let cart = []
+
+//Ask the users to enter 4 items(use a loop to add them to the cart)
+for(let i = 1; i <= 4; i++){
+    num = num + 1
+    let item = prompt(`Enter Item ${num}:  `)
+    cart.push(item)
+}
+
+//Print the full cart contents using a loop, numbered from 1
+
+console.log("THESE ARE THE ITEMS.")
+
+for(let i = 0; i < cart.length; i++){
+    numm = numm + 1
+    console.log(`${numm}. ${cart[i]}`)
+}
+
+//Ask the user to remove last item by typing yes (use pop()) and print the updated version of cart
+
+let answer = prompt("Remove Last Item: ")
+answer = answer.trim().toLowerCase()
+
+if(answer === "yes"){
+    cart.pop()
+    console.log("Updated version")
+    console.log(`${numm} ${cart}`)
+}
+//If they type No print  Cart Unchanged 
+else if(answer === "no"){
+    console.log("Cart Unchanged")
+}
